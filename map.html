@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peta - MAPPALAE</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+  <div class="map-header">
+    <h1>📍 MAPPALAE Navigator</h1>
+    <p>Temukan lokasi ruang kelas, laboratorium, atau fasilitas sekolah dengan cepat!</p>
+  </div>
+
+  <div class="navbar">
+    <input type="text" id="searchBox" placeholder="🔍 Cari lokasi (misal: Kantin, Lab RPL, Gerbang Utama)...">
+    <button id="btnHome" onclick="window.location.href='index.html'">🏠 Kembali</button>
+  </div>
+
+  <div id="map"></div>
+
+  <div id="welcome">
+    <h2>Selamat Datang di Peta SMK Telkom Makassar 🎓</h2>
+    <p>Ketik nama lokasi di kotak pencarian di atas untuk memulai navigasi!</p>
+  </div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
